@@ -69,6 +69,7 @@ function crearAnillos({radioInterior, radioExterior, textura}) {
   const geometria = new THREE.RingGeometry(radioInterior, radioExterior, SEGMENTOS_ANILLO);
   const posiciones = geometria.attributes.position;
   const uv = geometria.attributes.uv;
+  const vertice = new THREE.Vector3();
   for (let i = 0; i < posiciones.count; i++) {
     vertice.fromBufferAttribute(posiciones, i);
     uv.setX(i, (vertice.length() - radioInterior) / (radioExterior - radioInterior), 0.5);

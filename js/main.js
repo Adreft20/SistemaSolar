@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { crearEscena } from './escena.js';
-import { crearControles } from './controles.js';
+import { crearControles, actualizarZoomTeclado } from './controles.js';
 import { agregarIluminacion } from './iluminacion.js';
 import { crearSol, actualizarSol } from './sol.js';
 import { crearPlanetas, actualizarPlanetas } from './planetas.js';
@@ -17,13 +17,14 @@ const planetas = crearPlanetas(escena, DATOS_PLANETAS);
 crearEstrellas(escena);
 
 // dt (segundos entre cuadros) hace que la velocidad no dependa de los FPS.
-const reloj = new THREE.Clock();
+const reloj = new THREE.Timer();
 
 function animar() {
   const dt = reloj.getDelta();
   actualizarSol(sol, dt);
   actualizarPlanetas(planetas, dt);
   controles.update();
+  actualizarZoomTeclado(controles, dt);
   renderer.render(escena, camara);
   requestAnimationFrame(animar);
 }

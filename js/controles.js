@@ -15,7 +15,7 @@ export function crearControles(camara, elemento) {
   addEventListener('keydown', (e) => {
     if (e.code in teclasZoom) {
       teclasZoom[e.code] = true;
-      preventDefault(); // evita que la página se desplace
+      e.preventDefault(); // evita que la página se desplace
     }
   });
   addEventListener('keyup', (e) => {
@@ -36,7 +36,7 @@ export function actualizarZoomTeclado(controles, dt) {
   let direccion = 0;
   if (teclasZoom.PageUp) direccion -= 1; //acercar
   if (teclasZoom.PageDown) direccion += 1; // alejar
-  if (direccion == 0) return; 
+  if (direccion === 0) return; 
 
   const desplazamiento = controles.object.position.clone().sub(controles.target);
   const factor = Math.exp(direccion * VELOCIDAD_ZOOM_TECLADO * dt);

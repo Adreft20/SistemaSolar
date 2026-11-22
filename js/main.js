@@ -17,14 +17,14 @@ const planetas = crearPlanetas(escena, DATOS_PLANETAS);
 crearEstrellas(escena);
 
 // dt (segundos entre cuadros) hace que la velocidad no dependa de los FPS.
-const reloj = new THREE.Timer();
+const reloj = new THREE.Clock();
 
 function animar() {
   const dt = reloj.getDelta();
   actualizarSol(sol, dt);
   actualizarPlanetas(planetas, dt);
-  controles.update();
   actualizarZoomTeclado(controles, dt);
+  controles.update();
   renderer.render(escena, camara);
   requestAnimationFrame(animar);
 }

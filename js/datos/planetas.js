@@ -1,0 +1,8 @@
+// Datos de cada planeta. Las escalas no son reales: están ajustadas
+// para que la escena sea navegable.
+// radio: tamaño de la esfera | distancia: radio de la órbita
+// velOrbita: velocidad de traslación | velRotacion: velocidad de giro sobre su eje
+export const DATOS_PLANETAS = [
+  { nombre: 'Mercurio', radio: 0.8, textura: 'texturas/2k_mercury.jpg',      distancia: 12, velOrbita: 1.6, velRotacion: 0.5 },
+  { nombre: 'Tierra',   radio: 1.6, textura: 'texturas/2k_earth_daymap.jpg', distancia: 22, velOrbita: 0.8, velRotacion: 2.0 }
+];

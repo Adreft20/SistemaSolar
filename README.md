@@ -1,6 +1,6 @@
 # Sistema Solar 3D
 
-Visualizador interactivo del Sistema Solar que corre en el navegador, desarrollado con Three.js sobre WebGL como proyecto final de Graficación por Computadora (semestre agosto-diciembre 2026).
+Visualizador interactivo del Sistema Solar que corre en el navegador, desarrollado con Three.js sobre WebGL como proyecto final de Computer Graphics (semestre agosto-diciembre 2026).
 
 El usuario puede recorrer la escena con el mouse y observar la traslación de los planetas alrededor del Sol y su rotación sobre su propio eje. El proyecto aplica modelado 3D, transformaciones geométricas jerárquicas, iluminación, mapeo de texturas, cámara en perspectiva, animación en tiempo real y un sistema de partículas para el fondo estelar.
 
@@ -13,7 +13,7 @@ El usuario puede recorrer la escena con el mouse y observar la traslación de lo
 
 ## Integrantes
 
-- Adrián _(completar apellidos)_
+- Adrián Osvaldo Guerrero Serrano
 
 ## Estructura del proyecto
 
@@ -38,7 +38,7 @@ sistema-solar/
 
 1. Clonar el repositorio:
    ```
-   git clone <URL-del-repositorio>
+   git clone https://github.com/Adreft20/SistemaSolar
    cd sistema-solar
    ```
 2. No requiere instalar dependencias. Three.js se descarga desde el CDN, por lo que se necesita conexión a internet.

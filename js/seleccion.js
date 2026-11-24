@@ -11,13 +11,13 @@ export function crearSeleccion({ camara, controles, elemento, planetas }) {
     const raycaster = new THREE.Raycaster();
     const puntero = new THREE.Vector2();
     const mallas = planetas.map(p => p.malla);
-    const panel = document.getElementById('panel-info');
+    const panel = document.getElementById('panel');
 
     const posicionPlaneta = new THREE.Vector3();
     const objetivoAnterior = new THREE.Vector3();
     const desplazamiento = new THREE.Vector3();
 
-    let planetaSeleccionado = null;
+    let seleccionado = null;
     let acercando = false;
     let inicioClic = null;
 
@@ -67,7 +67,7 @@ export function crearSeleccion({ camara, controles, elemento, planetas }) {
         if (e.code === 'Escape') deseleccionarPlaneta();
         if (e.code === 'PageUp' || e.code === 'PageDown') acercando = false;
     });
-    document.getElementById('cerrar-panel').addEventListener('click', deseleccionarPlaneta);
+    document.getElementById('panel-cerrar').addEventListener('click', deseleccionarPlaneta);
 
     function actualizar(dt) {
         if (!seleccionado) {
@@ -110,7 +110,7 @@ export function crearSeleccion({ camara, controles, elemento, planetas }) {
         panel.querySelector('#panel-descripcion').textContent = info.descripcion;
 
         const filas = [
-            ['Diametro', info.diametro],
+            ['Diámetro', info.diametro],
             ['Distancia al Sol', info.distanciaSol],
             ['Año de traslación', info.periodoOrbital],
             ['Día de rotación', info.duracionDia],

@@ -15,7 +15,7 @@ const controles = crearControles(camara, renderer.domElement);
 agregarIluminacion(escena);
 const sol = crearSol(escena);
 const planetas = crearPlanetas(escena, DATOS_PLANETAS);
-const seleccion = creacrSeleccion({ camara, controles, elemento: renderer.domElement, planetas });
+const seleccion = crearSeleccion({ camara, controles, elemento: renderer.domElement, planetas });
 crearEstrellas(escena);
 
 // dt (segundos entre cuadros) hace que la velocidad no dependa de los FPS.

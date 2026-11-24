@@ -7,13 +7,13 @@
 export const DATOS_PLANETAS = [
   { nombre: 'Mercurio', radio: 0.8, textura: 'texturas/2k_mercury.jpg',      distancia: 12, velOrbita: 1.6, velRotacion: 0.5, inclinacion: 0, 
     info: {
-      tipo: 'Planeta rocoso', diametro: '4.879 km', distanciaSol: '57.9 millones de km', periodoOrbital: '88 días', duracionDia: '58.6 días',
+      tipo: 'Planeta rocoso', diametro: '4,879 km', distanciaSol: '57.9 millones de km', periodoOrbital: '88 días', duracionDia: '58.6 días',
       descripcion: 'Es el planeta más pequeño y el más cercano al Sol. Casi no tiene atmósfera, por lo que su temperatura va de unos -170°C a 430°C.'
     }
   },
   { nombre: 'Venus',   radio: 1.5, textura: 'texturas/2k_venus_surface.jpg', distancia: 17, velOrbita: 1.2, velRotacion: 0.3, inclinacion: 177.4,
     info: {
-      tipo: 'Planeta rocoso', diametro: '12,104 km', distanciaSol: '108.2 millones de km', periodoOrbital: '225 días', duracionDia: '243 días (retrogrado)',
+      tipo: 'Planeta rocoso', diametro: '12,104 km', distanciaSol: '108.2 millones de km', periodoOrbital: '225 días', duracionDia: '243 días (retrógrada)',
       descripcion: 'Su densa atmósfera de dióxido de carbono provoca un efecto invernadero tan fuerte que es el planeta más caliente del sistema. Gira en sentido contrario a la mayoría de los planetas.'
     }
   },

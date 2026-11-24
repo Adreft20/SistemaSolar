@@ -20,7 +20,12 @@ export const DATOS_PLANETAS = [
   { 
     nombre: 'Tierra',   radio: 1.6, textura: 'texturas/2k_earth_daymap.jpg', distancia: 22, velOrbita: 0.8, velRotacion: 2.0, inclinacion: 23.4, 
     lunas: [
-      { nombre: 'Luna', radio: 0.45, textura: 'texturas/2k_moon.jpg', distancia: 3, velOrbita: 3.0 }
+      { nombre: 'Luna', radio: 0.45, textura: 'texturas/2k_moon.jpg', distancia: 3, velOrbita: 3.0,
+        info: {
+          tipo: 'Satélite natural', diametro: '3,474 km', distanciaTierra: '384,400 km', periodoOrbital: '27.3 días', duracionDia: '27.3 días',
+          descripcion: 'Es el único satélite natural de la Tierra y el quinto más grande del Sistema Solar. Su gravedad provoca las mareas y estabiliza la inclinación del eje terrestre.'
+        }
+       }
     ],
     info: {
       tipo: 'Planeta rocoso', diametro: '12,756 km', distanciaSol: '149.6 millones de km', periodoOrbital: '365.25 días', duracionDia: '23.9 horas',

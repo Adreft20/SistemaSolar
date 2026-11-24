@@ -25,7 +25,7 @@ export const DATOS_PLANETAS = [
           tipo: 'Satélite natural', diametro: '3,474 km', distanciaTierra: '384,400 km', periodoOrbital: '27.3 días', duracionDia: '27.3 días',
           descripcion: 'Es el único satélite natural de la Tierra y el quinto más grande del Sistema Solar. Su gravedad provoca las mareas y estabiliza la inclinación del eje terrestre.'
         }
-       }
+      }
     ],
     info: {
       tipo: 'Planeta rocoso', diametro: '12,756 km', distanciaSol: '149.6 millones de km', periodoOrbital: '365.25 días', duracionDia: '23.9 horas',

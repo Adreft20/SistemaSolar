@@ -5,12 +5,16 @@ const VELOCIDAD_SEGUIMIENTO = 5;        // qué tan rápido la cámara alcanza a
 const FACTOR_DISTANCIA = 6;             // al seleccionar, la cámara se coloca a radio × factor del planeta
 const DISTANCIA_MINIMA_GENERAL = 8;     // la misma que en controles.js
 
-// Selección de planets con el mouse mediante raycasting, panel de información
+// Selección de planetas con el mouse mediante raycasting, panel de información
 // y seguimiento de la cámara al planeta seleccionado
 export function crearSeleccion({ camara, controles, elemento, planetas }) {
     const raycaster = new THREE.Raycaster();
     const puntero = new THREE.Vector2();
-    const mallas = planetas.map(p => p.malla);
+    
+    // Planetas y sus lunas: todo lo que se puede seleccionar con el mouse
+    const seleccionables = planetas.flatMap((p) => [p, ...p.lunas]);
+    const mallas = seleccionables.map((s) => s.malla);
+    
     const panel = document.getElementById('panel');
 
     const posicionPlaneta = new THREE.Vector3();
@@ -29,7 +33,7 @@ export function crearSeleccion({ camara, controles, elemento, planetas }) {
         puntero.y = -((evento.clientY - rect.top) / rect.height) * 2 + 1;
         raycaster.setFromCamera(puntero, camara);
         const [impacto] = raycaster.intersectObjects(mallas, false);
-        return impacto ? planetas.find(p => p.malla === impacto.object) : null;
+        return impacto ? seleccionables.find((s) => s.malla === impacto.object) : null;
     }
 
     function seleccionarPlaneta(planeta) {
@@ -109,9 +113,13 @@ export function crearSeleccion({ camara, controles, elemento, planetas }) {
         panel.querySelector('#panel-tipo').textContent = info.tipo;
         panel.querySelector('#panel-descripcion').textContent = info.descripcion;
 
+        const filaDistancia = info.distanciaSol
+            ? ['Distancia al Sol', info.distanciaSol]
+            : ['Distancia a la Tierra', info.distanciaTierra];
+
         const filas = [
             ['Diámetro', info.diametro],
-            ['Distancia al Sol', info.distanciaSol],
+            filaDistancia,
             ['Año de traslación', info.periodoOrbital],
             ['Día de rotación', info.duracionDia],
         ];

@@ -53,13 +53,13 @@ function crearEsfera(nombre, radio, textura) {
 
 // La malla de la luna es hija de su pivote y no gira por su cuenta, así que siempre
 // muestra la misma cara al planeta, igual que la Luna real (rotación síncrona).
-function crearLuna(centroPlaneta, {nombre, radio, textura, distancia, velOrbita}) {
+function crearLuna(centroPlaneta, {nombre, radio, textura, distancia, velOrbita, info}) {
   const pivote = new THREE.Object3D();
   const malla = crearEsfera(nombre, radio, textura);
   malla.position.x = distancia;
   pivote.add(malla);
   centroPlaneta.add(pivote);
-  return { nombre, pivote, malla, velOrbita };
+  return { nombre, radio, info, pivote, malla, velOrbita };
 }
 
 // RingGeometry asigna coordenadas UV planas, pero la imagen de los anillos es una franja

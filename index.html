@@ -15,7 +15,14 @@
   </script>
 </head>
 <body>
-  <div id="ayuda">Arrastra para rotar, rueda o PgUp/PgDown para acercar, clic derecho para desplazar</div>
+  <div id="ayuda">Arrastra para rotar, rueda o PgUp/PgDn para acercar, clic derecho para desplazar, clic en un planeta para ver su información (Esc para soltarlo)</div>
+  <aside id="panel" hidden>
+    <button id="panel-cerrar" aria-label="Cerrar panel">×</button>
+    <h2 id="panel-nombre"></h2>
+    <p id="panel-tipo"></p>
+    <p id="panel-datos"></p>
+    <dl id="panel-descripcion"></dl>
+  </aside>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>

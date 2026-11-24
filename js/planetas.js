@@ -39,7 +39,7 @@ function crearPlaneta(escena, datos) {
   escena.add(pivote);
   escena.add(crearLineaOrbita(distancia));
 
-  return { nombre, pivote, centro, malla, velOrbita, velRotacion, lunas: lunasCreadas };
+  return { nombre, radio, info: datos.info,pivote, centro, malla, velOrbita, velRotacion, lunas: lunasCreadas };
 }
 
 function crearEsfera(nombre, radio, textura) {

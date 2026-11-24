@@ -6,6 +6,7 @@ import { crearSol, actualizarSol } from './sol.js';
 import { crearPlanetas, actualizarPlanetas } from './planetas.js';
 import { crearEstrellas } from './estrellas.js';
 import { DATOS_PLANETAS } from './datos/planetas.js';
+import { crearSeleccion } from './seleccion.js';
 
 // Punto de entrada: arma la escena y arranca el ciclo de animación.
 const { escena, camara, renderer } = crearEscena(document.body);
@@ -14,6 +15,7 @@ const controles = crearControles(camara, renderer.domElement);
 agregarIluminacion(escena);
 const sol = crearSol(escena);
 const planetas = crearPlanetas(escena, DATOS_PLANETAS);
+const seleccion = creacrSeleccion({ camara, controles, elemento: renderer.domElement, planetas });
 crearEstrellas(escena);
 
 // dt (segundos entre cuadros) hace que la velocidad no dependa de los FPS.
@@ -24,6 +26,7 @@ function animar() {
   actualizarSol(sol, dt);
   actualizarPlanetas(planetas, dt);
   actualizarZoomTeclado(controles, dt);
+  seleccion.actualizar(dt);
   controles.update();
   renderer.render(escena, camara);
   requestAnimationFrame(animar);

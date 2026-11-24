@@ -19,3 +19,34 @@ canvas {
   padding: 8px 12px;
   border-radius: 6px;
 }
+
+#panel {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 280px;
+  padding: 16px 18px;
+  border-radius: 8px;
+  background: rgba(2, 3, 10, 0.8);
+  border: 1px solid #2a3147;
+  color: #c8d0e0;
+  font: 14px/1.5 system-ui, sans-serif;
+}
+#panel[hidden] { display: none; }
+#panel h2 { margin: 0; font-size: 20px; color: #fff; }
+#panel-tipo { margin: 2px 0 12px; color: #8a93a8; }
+#panel dl { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; margin: 0 0 12px; }
+#panel dt { color: #8a93a8; }
+#panel dd { margin: 0; text-align: right; }
+#panel-descripcion { margin: 0; }
+#panel-cerrar {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: #8a93a8;
+  font-size: 20px;
+  cursor: pointer;
+}
+#panel-cerrar:hover { color: #fff; }

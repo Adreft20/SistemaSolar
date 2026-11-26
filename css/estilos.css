@@ -50,3 +50,30 @@ canvas {
   cursor: pointer;
 }
 #panel-cerrar:hover { color: #fff; }
+
+#tiempo {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: rgba(2, 3, 10, 0.8);
+  border: 1px solid #2a3147;
+  color: #c8d0e0;
+  font: 14px/1 system-ui, sans-serif;
+}
+#tiempo button {
+  width: 32px;
+  height: 28px;
+  border: 1px solid #2a3147;
+  border-radius: 6px;
+  background: #0b0f1e;
+  color: #c8d0e0;
+  font-size: 14px;
+  cursor: pointer;
+}
+#tiempo button:hover { background: #1a2036; }
+#tiempo-valor { min-width: 64px; text-align: center; }

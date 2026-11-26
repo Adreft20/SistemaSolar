@@ -24,12 +24,12 @@ const tiempo = crearControlTiempo();
 const reloj = new THREE.Clock();
 
 function animar() {
-  const dt = reloj.getDelta();
+  const dt = Math.min(reloj.getDelta(), 0.1);
   const dtSimulacion = dt * tiempo.escala();
 
-  actualizarSol(sol, dt);
-  actualizarPlanetas(planetas, dt);
-  
+  actualizarSol(sol, dtSimulacion);
+  actualizarPlanetas(planetas, dtSimulacion);
+
   actualizarZoomTeclado(controles, dt);
   seleccion.actualizar(dt);
   controles.update();

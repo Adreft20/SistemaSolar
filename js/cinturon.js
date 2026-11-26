@@ -5,7 +5,7 @@ const RADIO_INTERIOR = 32;      //entre la órbita de Marte (28) y la de Júpite
 const RADIO_EXTERIOR = 37;
 const GROSOR = 1.2;             // dispersión vertical total
 const TAMANO_PARTICULA = 0.35;
-const TAMANO_ORBITA = 0.15;     //intermedia entre Marte y Júpiter
+const VELOCIDAD_ORBITA = 0.15;     //intermedia entre Marte y Júpiter
 
 // Cinturon de asteroides como sistema de partículas: cada asteroide es un punto
 // con posición y color generados aleatoriamente dentro de un anillo.

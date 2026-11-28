@@ -72,7 +72,7 @@ function crearAnillos({radioInterior, radioExterior, textura}) {
   const vertice = new THREE.Vector3();
   for (let i = 0; i < posiciones.count; i++) {
     vertice.fromBufferAttribute(posiciones, i);
-    uv.setX(i, (vertice.length() - radioInterior) / (radioExterior - radioInterior), 0.5);
+    uv.setXY(i, (vertice.length() - radioInterior) / (radioExterior - radioInterior), 0.5);
   }
 
   const material = new THREE.MeshStandardMaterial({

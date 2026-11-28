@@ -5,7 +5,7 @@ const VELOCIDAD_ZOOM_TECLADO = 1.5;
 const teclasZoom = {PageUp: false, PageDown: false};
 
 // Controles orbitales: rotar con clic izquierdo, zoom con la rueda
-// (o con PgUp y PgDown y desplazamiento con clic derecho.
+// (o con PgUp y PgDown y desplazamiento con clic derecho).
 export function crearControles(camara, elemento) {
   const controles = new OrbitControls(camara, elemento);
   controles.enableDamping = true; // movimiento suavizado

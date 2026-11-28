@@ -5,7 +5,7 @@ export function crearEscena(contenedor) {
   const escena = new THREE.Scene();
 
   const camara = new THREE.PerspectiveCamera(60, innerWidth / innerHeight, 0.1, 2000);
-  camara.position.set(0, 30, 60);
+  camara.position.set(0, 70, 130);
 
   const renderer = new THREE.WebGLRenderer({ antialias: true });
   renderer.setSize(innerWidth, innerHeight);

@@ -31,7 +31,7 @@ export function crearCinturon(escena){
     geometria.setAttribute('position', new THREE.BufferAttribute(posiciones, 3));
     geometria.setAttribute('color', new THREE.BufferAttribute(colores, 3));
 
-    // sizeAttenuatrion en true: a diferencia de las estrellas, los asterioides se ven
+    // sizeAttenuation en true: a diferencia de las estrellas, los asteroides se ven
     // más pequeños conforme la cámara se aleja
 
     const material = new THREE.PointsMaterial({

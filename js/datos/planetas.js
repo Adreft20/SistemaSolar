@@ -3,7 +3,7 @@
 // radio: tamaño de la esfera | distancia: radio de la órbita
 // velOrbita: velocidad de traslación | velRotacion: velocidad de giro sobre su eje
 // inclinacion: inclinación del eje de rotación (en grados) | anillos: datos de los anillos (si los tiene)
-// info: datos reales que se muestran en el panel (fuente: NASA Planetary Fact Sheet)
+// info: datos reales que se muestran en el panel 
 export const DATOS_PLANETAS = [
   { nombre: 'Mercurio', radio: 0.8, textura: 'texturas/2k_mercury.jpg',      distancia: 12, velOrbita: 1.6, velRotacion: 0.5, inclinacion: 0, 
     info: {

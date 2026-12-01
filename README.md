@@ -24,7 +24,7 @@ El visualizador representa al Sol, los ocho planetas, la Luna, los anillos de Sa
 - WebGL
 - HTML5 y CSS3
 
-## Integrante
+## Alumno
 
 - Adrián Osvaldo Guerrero Serrano
 

@@ -106,6 +106,3 @@ Probado en Brave y Microsoft Edge sobre Windows 11.
 - Biblioteca: Three.js (https://threejs.org), licencia MIT.
 - Datos de los planetas del panel: NASA Planetary Fact Sheet (https://nssdc.gsfc.nasa.gov/planetary/factsheet/).
 
-## Uso de herramientas de IA
-
-Durante el desarrollo se utilizó Claude (Anthropic) como apoyo para la planeación, la propuesta de código, la depuración y la documentación. Todo el código fue integrado, probado y revisado por el autor. El detalle se encuentra en la sección 7.5 del documento técnico.
